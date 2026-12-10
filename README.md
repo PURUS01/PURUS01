@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/PURUS01"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1e3a8a&height=140&text=Purusothman&fontSize=42&fontColor=ffffff&fontAlignY=45&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20Web%20%26%20Mobile%20Developer&descSize=16&descAlignY=72" alt="Purusothman — Software Engineer" /></a>
+<a href="https://github.com/PURUS01"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1e3a8a&height=140&text=Purusothman&fontSize=42&fontColor=ffffff&fontAlignY=45&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20Web%20and%20Mobile%20Developer&descSize=16&descAlignY=72" width="100%" alt="Purusothman — Software Engineer" /></a>
 
 <a href="https://github.com/PURUS01"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&pause=1500&color=3B82F6&center=true&vCenter=true&width=520&lines=Building+scalable+web+applications;Laravel+%E2%80%A2+React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Mobile+apps+with+React+Native+%26+Expo;Real-time+systems+%26+modern+UI" alt="Typing summary" /></a>
 
