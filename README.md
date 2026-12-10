@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="https://github.com/PURUS01"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1e3a8a&height=140&text=Purusothman&fontSize=42&fontColor=ffffff&fontAlignY=45&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20Web%20Developer&descSize=16&descAlignY=72" alt="Purusothman — Software Engineer" /></a>
+<a href="https://github.com/PURUS01"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1e3a8a&height=140&text=Purusothman&fontSize=42&fontColor=ffffff&fontAlignY=45&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20Web%20%26%20Mobile%20Developer&descSize=16&descAlignY=72" alt="Purusothman — Software Engineer" /></a>
 
-<a href="https://github.com/PURUS01"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&pause=1500&color=3B82F6&center=true&vCenter=true&width=520&lines=Building+scalable+web+applications;Laravel+%E2%80%A2+React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Real-time+systems+%26+modern+UI" alt="Typing summary" /></a>
+<a href="https://github.com/PURUS01"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&pause=1500&color=3B82F6&center=true&vCenter=true&width=520&lines=Building+scalable+web+applications;Laravel+%E2%80%A2+React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Mobile+apps+with+React+Native+%26+Expo;Real-time+systems+%26+modern+UI" alt="Typing summary" /></a>
 
 <a href="https://github.com/PURUS01"><img src="https://img.shields.io/badge/GitHub-PURUS01-0f172a?style=flat-square&logo=github" alt="GitHub" /></a>
 <a href="https://github.com/PURUS01?tab=followers"><img src="https://img.shields.io/github/followers/PURUS01?style=flat-square&color=1e3a8a&label=Followers" alt="Followers" /></a>
@@ -14,10 +14,11 @@
 
 ### 👨‍💻 About Me
 
-I'm a **Software Engineer** focused on building full-stack web applications that are reliable, fast and easy to use. I work mainly with **Laravel** on the backend and **React / Next.js** on the frontend, and I take projects from development through to deployment.
+I'm a **Software Engineer** focused on building full-stack web and mobile applications that are reliable, fast and easy to use. I work mainly with **Laravel** on the backend, **React / Next.js** on the web, and **React Native (Expo)** on mobile, and I take projects from development through to deployment.
 
 - 🔧 **Backend** — Laravel APIs, authentication, admin panels, real-time features with Laravel Reverb
 - 🎨 **Frontend** — React and Next.js apps with TypeScript, Tailwind CSS and smooth animations
+- 📱 **Mobile** — Cross-platform apps with React Native, Expo and Firebase
 - ☁️ **Deployment** — Docker containers, Vercel, and self-hosted Coolify servers
 
 ---
@@ -52,6 +53,14 @@ I'm a **Software Engineer** focused on building full-stack web applications that
       <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
       <img src="https://img.shields.io/badge/Alpine.js-8BC0D0?style=flat-square&logo=alpinedotjs&logoColor=black" />
       <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Mobile</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" />
+      <img src="https://img.shields.io/badge/NativeWind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
     </td>
   </tr>
   <tr>
@@ -105,6 +114,22 @@ I'm a **Software Engineer** focused on building full-stack web applications that
       <img src="https://img.shields.io/badge/Laravel_12-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
       <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
       <img src="https://img.shields.io/badge/Alpine.js-8BC0D0?style=flat-square&logo=alpinedotjs&logoColor=black" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🥪 <a href="https://github.com/PURUS01/Canteen-Inventory">Canteen Inventory</a> <sup>NEW</sup></h4>
+      <p>Mobile app for managing a canteen — products, daily sales, summaries with charts, report export, and offline detection.</p>
+      <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" />
+      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
+    </td>
+    <td width="50%" valign="top">
+      <h4>🏠 <a href="https://github.com/PURUS01/Web-Rent">Web-Rent</a></h4>
+      <p>Rental &amp; sales marketplace for houses and vehicles, with user listings, rent requests, and an admin dashboard.</p>
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
+      <img src="https://img.shields.io/badge/Blade-F05340?style=flat-square&logo=laravel&logoColor=white" />
+      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
     </td>
   </tr>
 </table>
