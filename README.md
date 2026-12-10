@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1e3a8a&height=140&text=Purusothman&fontSize=42&fontColor=ffffff&fontAlignY=45&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20Web%20Developer&descSize=16&descAlignY=72" alt="Purusothman — Software Engineer" />
+<a href="https://github.com/PURUS01"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1e3a8a&height=140&text=Purusothman&fontSize=42&fontColor=ffffff&fontAlignY=45&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20Web%20Developer&descSize=16&descAlignY=72" alt="Purusothman — Software Engineer" /></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&pause=1500&color=3B82F6&center=true&vCenter=true&width=520&lines=Building+scalable+web+applications;Laravel+%E2%80%A2+React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Real-time+systems+%26+modern+UI" alt="Typing summary" />
+<a href="https://github.com/PURUS01"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&pause=1500&color=3B82F6&center=true&vCenter=true&width=520&lines=Building+scalable+web+applications;Laravel+%E2%80%A2+React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Real-time+systems+%26+modern+UI" alt="Typing summary" /></a>
 
 <a href="https://github.com/PURUS01"><img src="https://img.shields.io/badge/GitHub-PURUS01-0f172a?style=flat-square&logo=github" alt="GitHub" /></a>
 <a href="https://github.com/PURUS01?tab=followers"><img src="https://img.shields.io/github/followers/PURUS01?style=flat-square&color=1e3a8a&label=Followers" alt="Followers" /></a>
-<img src="https://komarev.com/ghpvc/?username=PURUS01&style=flat-square&color=3b82f6&label=Profile+Views" alt="Profile views" />
+<a href="https://github.com/PURUS01"><img src="https://komarev.com/ghpvc/?username=PURUS01&style=flat-square&color=3b82f6&label=Profile+Views" alt="Profile views" /></a>
 
 </div>
 
@@ -115,12 +115,20 @@ I'm a **Software Engineer** focused on building full-stack web applications that
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PURUS01&theme=tokyonight" alt="Profile details" />
+<a href="https://github.com/PURUS01">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PURUS01&theme=tokyonight" alt="Profile details" />
+</a>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=PURUS01&theme=tokyonight" alt="GitHub stats" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PURUS01&theme=tokyonight" alt="Top languages" />
+<a href="https://github.com/PURUS01?tab=repositories">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=PURUS01&theme=tokyonight" alt="GitHub stats" />
+</a>
+<a href="https://github.com/PURUS01?tab=repositories&sort=stargazers">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PURUS01&theme=tokyonight" alt="Top languages" />
+</a>
 
-<img width="100%" src="https://streak-stats.demolab.com?user=PURUS01&background=1A1B27&border=1A1B27&stroke=3B82F6&ring=3B82F6&fire=3B82F6&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=3B82F6&sideLabels=70A5FD&dates=94A3B8&hide_border=true" alt="GitHub streak" />
+<a href="https://github.com/PURUS01">
+  <img width="100%" src="https://streak-stats.demolab.com?user=PURUS01&background=1A1B27&border=1A1B27&stroke=3B82F6&ring=3B82F6&fire=3B82F6&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=3B82F6&sideLabels=70A5FD&dates=94A3B8&hide_border=true" alt="GitHub streak" />
+</a>
 
 </div>
 
