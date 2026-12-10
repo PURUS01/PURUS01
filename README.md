@@ -115,10 +115,12 @@ I'm a **Software Engineer** focused on building full-stack web applications that
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=PURUS01&show_icons=true&theme=tokyonight&bg_color=0f172a&title_color=3b82f6&icon_color=3b82f6&hide_border=true&hide_rank=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PURUS01&layout=compact&theme=tokyonight&bg_color=0f172a&title_color=3b82f6&hide_border=true" alt="Top languages" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PURUS01&theme=tokyonight" alt="Profile details" />
 
-<img src="https://streak-stats.demolab.com?user=PURUS01&background=0f172a&ring=3b82f6&fire=3b82f6&currStreakLabel=3b82f6&hide_border=true" alt="GitHub streak" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=PURUS01&theme=tokyonight" alt="GitHub stats" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PURUS01&theme=tokyonight" alt="Top languages" />
+
+<img width="100%" src="https://streak-stats.demolab.com?user=PURUS01&background=1A1B27&border=1A1B27&stroke=3B82F6&ring=3B82F6&fire=3B82F6&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=3B82F6&sideLabels=70A5FD&dates=94A3B8&hide_border=true" alt="GitHub streak" />
 
 </div>
 
